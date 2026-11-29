@@ -26,33 +26,27 @@
 
 **Web**
 
+<!-- Icônes animées en vague douce (régénérer avec : node scripts/build-stack.mjs) -->
 <p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,bootstrap,laravel,php,nodejs&theme=dark" alt="React, TypeScript, JavaScript, Next.js, Tailwind CSS, Bootstrap, Laravel, PHP, Node.js" />
+  <img src="./assets/stack-web.svg" alt="React, TypeScript, JavaScript, Next.js, Tailwind CSS, Bootstrap, Laravel, PHP, Node.js" />
 </p>
 
 **Données**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,postgres&theme=dark" alt="MySQL, MongoDB, Supabase, PostgreSQL" />
+  <img src="./assets/stack-data.svg" alt="MySQL, MongoDB, Supabase, PostgreSQL" />
 </p>
 
-**IA & Data Science**
+**IA & Data Science** — Machine Learning · analyse et visualisation de données
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" alt="Python, Scikit-learn" />
-  <br />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Machine_Learning-8B5CF6?style=for-the-badge" alt="Machine Learning" />
+  <img src="./assets/stack-ai.svg" alt="Python, Scikit-learn, Pandas, NumPy, Jupyter" />
 </p>
 
 **Automatisation & outils**
 
 <p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" alt="Git, GitHub, Docker, VS Code, Postman" />
+  <img src="./assets/stack-tools.svg" alt="n8n, Git, GitHub, Docker, VS Code, Postman" />
 </p>
 
 ## 🚀 Projets
@@ -62,7 +56,7 @@
 | **Agri-360** | Plateforme SaaS de gestion agricole : employés, pointage, paie automatisée et diagnostic IA des maladies des plantes (projet d'équipe, stage chez IDIMASEP) | Laravel · React · TypeScript · MySQL · JWT | [Site](https://agri360.ma) |
 | **Saqia** | E-commerce de matériel d'eau et d'irrigation : catalogue mobile, devis via WhatsApp, espace admin | Next.js · React · TypeScript · Supabase | [Site](https://saqia.site) · [Code](https://github.com/WALID-ELKHADIR/agri-ecommerce) |
 | **CentreForm** | Gestion des emplois du temps d'un centre de formation, détection des conflits d'horaires | React · Vite · Tailwind CSS | [Démo](https://gestion-de-formation.vercel.app/) · [Code](https://github.com/WALID-ELKHADIR/Gestion_de_Formation) |
-| **Portfolio 3D** | Mon portfolio : un réseau de neurones vivant en 3D | React Three Fiber · GSAP · TypeScript | [Site](https://walid-elkhadir.vercel.app) · [Code](https://github.com/WALID-ELKHADIR/portfolio) |
+| **Portfolio** | Mon portfolio : un réseau de neurones vivant en 3D | React Three Fiber · GSAP · TypeScript | [Site](https://walid-elkhadir.vercel.app) · [Code](https://github.com/WALID-ELKHADIR/portfolio) |
 
 ## 📊 Langages les plus utilisés
 
